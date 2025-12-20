@@ -1,0 +1,3 @@
+com\student\studentManagementSystem\model\Student.class
+com\student\studentManagementSystem\StudentManagementSystemApplication.class
+com\student\studentManagementSystem\controller\studentController.class
